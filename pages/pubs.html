@@ -120,6 +120,10 @@
   .pub .listen{
     margin-top:12px;
   }
+  .pub .pub-links{
+    display:flex; flex-direction:column; align-items:stretch; gap:8px; align-self:start;
+  }
+  .pub .pub-links .link{ text-align:center; align-self:stretch; }
   .pub audio{
     width:100%;
     max-width:420px;
@@ -172,6 +176,7 @@
     .stat .label{ font-size:11px; }
     .pub{ grid-template-columns:1fr; gap:8px; }
     .pub .link{ justify-self:flex-start; }
+    .pub .pub-links{ flex-direction:row; flex-wrap:wrap; justify-self:flex-start; }
     .service-grid{ grid-template-columns:1fr; }
     .service-item:nth-last-child(-n+2){ border-bottom:none; }
     .service-item:last-child{ border-bottom:1px solid var(--line); }
@@ -232,6 +237,18 @@
             <p class="meta"><span class="journal">Frontiers in Plant Science</span> 17:1803976 · Gutierrez N, Castro P, Rubio J, <strong>Die JV</strong></p>
           </div>
           <a class="link" href="https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1803976/full" target="_blank" rel="noopener">Read →</a>
+        </div>
+
+        <div class="pub">
+          <span class="year">2026</span>
+          <div>
+            <h3>A centralized interactive tool for genomic data on heat shock protein 90 in Fagaceae species</h3>
+            <p class="meta"><span class="journal">BMC Genomics</span> 27:310 · Postigo-Luque R, Guijo-Rubio D, Martín MÁ, Castro P, <strong>Die JV</strong></p>
+          </div>
+          <div class="pub-links">
+            <a class="link" href="https://link.springer.com/article/10.1186/s12864-026-12697-9" target="_blank" rel="noopener">Read →</a>
+            <a class="link" href="../data/Centralizing_the_Genomic_Puzzle.mp4" target="_blank" rel="noopener">Video Summary ▶</a>
+          </div>
         </div>
 
         <div class="pub">
